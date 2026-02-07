@@ -1,0 +1,4 @@
+2026-02-07 10:19:09 [INFO] 开始分析项目: emreclsr/transfermarkt-mcp
+2026-02-07 10:19:12 [INFO] 项目类型分析完成: Python MCP服务端项目，支持stdio协议
+2026-02-07 10:19:30 [INFO] 修改pyproject.toml完成，包名: iflow-mcp_emreclsr-transfermarkt-mcp
+2026-02-07 10:23:04 [INFO] 本地测试成功！识别到16个工具，无环境变量需求

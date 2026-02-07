@@ -10,7 +10,6 @@ def create_mcp_server() -> FastMCP:
     """Create and configure the MCP server instance with all tools."""
     mcp = FastMCP(
         name="Transfermarkt MCP Server",
-        dependencies=["requests", "python-dotenv"],
     )
 
     # Import tools to register them

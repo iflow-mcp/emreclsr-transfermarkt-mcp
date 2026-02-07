@@ -15,7 +15,7 @@ def main() -> None:
     """Run the MCP server."""
     try:
         logger.info("Starting Transfermarkt MCP Server...")
-        mcp.run()
+        mcp.run(transport="stdio")
     except KeyboardInterrupt:
         logger.info("Server stopped by user")
     except Exception as e:

@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Configuration constants
-DEFAULT_BASE_URL = "http://127.0.0.1:8000"
+DEFAULT_BASE_URL = "https://transfermarkt-api.fly.dev"
 DEFAULT_TIMEOUT = 30
 DEFAULT_LOG_LEVEL = "INFO"
 
